@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Edu+VIC+WA+NT+Hand:wght@400..700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+
+  
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        Edu: ['Edu VIC WA NT Hand', 'sans-serif'],
+                        Bebas: ['Bebas Neue', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-emerald-600">
+    <header class="w-full h-10 bg-emerald-700 flex justify-between items-center p-2">
+        <div class="font-Edu animate-pulse text-white">
+            Digidex
+        </div>
+        <div class="h-full">
+            <button id="Botao" class="w-6 h-full flex flex-col justify-around">
+                <div class="w-full h-0.5 bg-white"></div>
+                <div class="w-full h-0.5 bg-white"></div>
+                <div class="w-full h-0.5 bg-white"></div>
+            </button>
+            <ul id="menu" class="absolute hidden bg-black/45 mt-2 right-0">
+                <li id="Home" class="text-white font-Bebas p-2 text-left hover:bg-emerald-600/50 cursor-pointer md:text-xl lg:text-3xl"> Home</li>
+                <li id="Digimon" data-log="digimon" class="text-white font-Bebas p-2 text-left hover:bg-emerald-600/50 cursor-pointer md:text-xl lg:text-3xl"> Digimons</li>
+                <li id="Outros" class="text-white font-Bebas p-2 text-left hover:bg-emerald-600/50 cursor-pointer md:text-xl lg:text-3xl"> Personagens</li>
+            </ul>
+        </div>
+       
+    </header>
+    <section class="bg-[url(./assets/img1.jpg)] w-full h-50 bg-cover bg-center p-2 flex items-center md:h-70">
+        <h1 class="font-Bebas text-white m-auto w-40 text-shadow-md text-4xl text-center md:text-5xl md:text-left md:m-0 md:w-60">
+            Pesquise sobre o seu Digimon Favorito
+        </h1>
+    </section>
+    <section class="log flex flex-col-reverse bg-emerald-600 md:grid md:grid-cols-3">
+        <div class="left-side hidden">
+            <div class="but-cont flex">
+                <button id="ant" class="bg-emerald-600 text-sm p-1 border-2 border-r-0 border-white w-full font-Bebas text-white hover:bg-white hover:text-emerald-600 md:text-xl lg:text-3xl" >Anterior</button>
+                <button id="prox" class="bg-emerald-600 text-sm p-1 border-2 border-white w-full font-Bebas text-white hover:bg-white hover:text-emerald-600 md:text-xl lg:text-3xl">Próximo</button>
+            </div>
+            <ul class="Lista h-30 overflow-scroll md:h-40 lg:h-60">
+                
+            </ul>
+            
+        </div>
+        <div class="right-side md:col-span-2">
+            <div class="info-cont m-2 p-2 border shadow-md bg-white shadow-gray-800 border-black hidden">
+                <img src="" class="digi-ph border border-black w-40 h-40  object-cover md:w-40 md:h-40 lg:w-60 lg:h-60" alt="">
+                <div class="digimon-info flex flex-col w-full m-1">
+                    <h1 class="digimon-name text-center font-Bebas text-2xl text-emerald-700 text-shadow-sm md:text-3xl"></h1>
+                    <h2 class="digimon-level text-center font-Bebas text-emerald-700 text-shadow-sm md:text-3xl"></h2>
+
+                </div>
+            </div>
+        </div>
+    </section>
+    <script src="./assets/comics.js"></script>
+</body>
+</html>
